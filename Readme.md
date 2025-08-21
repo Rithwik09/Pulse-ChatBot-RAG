@@ -1,3 +1,4 @@
+```bash
 rag_chatbot_backend/
 │
 ├── manage.py
@@ -37,16 +38,16 @@ rag_chatbot_backend/
 │   ├── views.py
 │   ├── urls.py
 │   ├── serializers.py
-│   └── prompts.py                    # (Optional) prompt templates etc.
+│   └── prompts.py                    # (Optional) prompt templates
 │
-├── rag_pipeline/                     # Optional: encapsulate RAG logic
+├── rag_pipeline/                     # Encapsulated RAG logic
 │   ├── __init__.py
 │   ├── embedder.py
 │   ├── retriever.py
 │   ├── vectorstore.py
 │   └── utils.py
 │
-└── media/                            # Where uploaded PDFs are stored
+└── media/                            # Uploaded PDFs storage
     └── uploads/
 
 
