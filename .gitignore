@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual environments
+venv/
+.env
+.vscode
+
+Pipfile
+Pipfile.lock
+
+# OS stuff
+.DS_Store
+Thumbs.db
+media/
